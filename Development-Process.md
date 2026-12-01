@@ -33,3 +33,15 @@ A temporary Git configuration override was used to resolve this issue. The branc
 6. Testing and Debugging
 
 A GitHub issue was created to organise and track application testing, debugging and future improvements. Testing results will be documented once verified.
+## 7. Final Development History
+
+| Stage | Activity | Outcome |
+| --- | --- | --- |
+| 1 | Initial implementation | Application developed |
+| 2 | GitHub configuration | Source code uploaded |
+| 3 | Automated testing | 15 out of 17 tests passed |
+| 4 | Debugging | Two validation errors corrected |
+| 5 | Retesting | All 17 tests passed |
+| 6 | Final debugging commit | Corrected source code uploaded |
+
+GitHub commits demonstrate the development, testing and improvement of the application.
