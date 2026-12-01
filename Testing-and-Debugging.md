@@ -67,3 +67,27 @@ The initial testing identified two failures requiring further investigation and 
 One confirmed error involved missing validation for null client names.
 
 Further corrections and retesting will be performed to improve application reliability.
+## 8. Debugging and Final Retesting
+
+Two validation errors were identified during initial automated testing.
+
+| Error | Correction | Retest Result |
+| --- | --- | --- |
+| Null client names | Added validation to reject missing client names. | Pass |
+| Non-finite weight values | Used math.isfinite() to reject invalid numerical weights. | Pass |
+
+## 9. Final Testing Results
+
+| Measurement | Before Debugging | After Debugging |
+| --- | --- | --- |
+| Total tests | 17 | 17 |
+| Passed | 15 | 17 |
+| Failed | 2 | 0 |
+| Pass rate | 88.2% | 100% |
+| Execution time | 0.104 seconds | 0.080 seconds |
+
+Following the corrections, all 17 automated tests were successfully executed and passed on 1 December 2026.
+
+The results demonstrate that the identified validation errors were successfully resolved.
+
+The automated tests verified the underlying Python functionality. Manual graphical user interface testing is separate.
