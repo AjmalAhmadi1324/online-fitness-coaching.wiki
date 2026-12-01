@@ -50,3 +50,20 @@ Testing is intended to identify errors and ensure that the selected data structu
 The testing plan has been established. Individual test results will be updated following verification.
 
 Any identified application errors and subsequent corrections will be documented through GitHub Issues and development commits.
+## 7. Initial Automated Testing Results
+
+Automated testing was successfully executed on 1 December 2026 using Python's unittest framework.
+
+| Measurement | Result |
+| --- | --- |
+| Total tests | 17 |
+| Passed | 15 |
+| Failed | 2 |
+| Pass rate | 88.2% |
+| Execution time | 0.104 seconds |
+
+The initial testing identified two failures requiring further investigation and debugging.
+
+One confirmed error involved missing validation for null client names.
+
+Further corrections and retesting will be performed to improve application reliability.
